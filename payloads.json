@@ -83,10 +83,10 @@
     },
     {
       "name": "VI-Patch",
-      "filename": "vi-patch-1.6.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.6/vi-patch.elf",
+      "filename": "vi-patch-1.7.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7/vi-patch.elf",
       "description": "VI patches for PS5",
-      "version": "v1.6",
+      "version": "v1.7",
       "category": "Utilities"
     }
   ]
