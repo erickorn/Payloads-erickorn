@@ -75,18 +75,18 @@
     },
     {
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "GTAVI.UnlockFPS_v1.18.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf",
+      "filename": "GTAVI.UnlockFPS_v1.20.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.20/GTAVI.UnlockFPS_v1.20.elf",
       "description": "Unlock FPS on Grand Theft Auto VI for jailbroken PS5",
-      "version": "v1.18",
+      "version": "v1.20",
       "category": "Development"
     },
     {
       "name": "VI-Patch",
-      "filename": "vi-patch-1.7.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7/vi-patch.elf",
+      "filename": "vi-patch-1.7.5.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7.5/vi-patch.elf",
       "description": "VI patches for PS5",
-      "version": "v1.7",
+      "version": "v1.7.5",
       "category": "Utilities"
     }
   ]
