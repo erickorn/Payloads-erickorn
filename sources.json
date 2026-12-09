@@ -34,5 +34,12 @@
     "asset_pattern": ".*\\.elf$",
     "category": "Utilities",
     "description": "VI patches for PS5"
+  },
+  {
+    "name": "LPZ-Framegen",
+    "repo": "Lilpez/LPZ-Framegen",
+    "asset_pattern": ".*\\.elf$",
+    "category": "Utilities",
+    "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!"
   }
 ]

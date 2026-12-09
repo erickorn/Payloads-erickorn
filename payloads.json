@@ -40,6 +40,14 @@
       "description": "VI patches for PS5",
       "version": "v1.9.5",
       "category": "Utilities"
+    },
+    {
+      "name": "LPZ-Framegen",
+      "filename": "lpz_framegen-1.3.6.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
+      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
+      "version": "v1.3.6",
+      "category": "Utilities"
     }
   ]
 }
