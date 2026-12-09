@@ -88,6 +88,14 @@
       "description": "VI patches for PS5",
       "version": "v1.9.5",
       "category": "Utilities"
+    },
+    {
+      "name": "nexHEN",
+      "filename": "nexHEN-PS4-1.00.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS4.elf",
+      "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
+      "version": "v1.00",
+      "category": "Utilities"
     }
   ]
 }

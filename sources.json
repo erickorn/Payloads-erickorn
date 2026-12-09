@@ -98,5 +98,12 @@
     "asset_pattern": ".*\\.elf$",
     "category": "Utilities",
     "description": "Payload para PS5"
+  },
+  {
+    "name": "nexHEN",
+    "repo": "ItsJokerZz/nexHEN",
+    "asset_pattern": ".*\\.elf$",
+    "category": "Utilities",
+    "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects."
   }
 ]
