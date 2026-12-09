@@ -18,14 +18,6 @@
       "category": "Jailbreak"
     },
     {
-      "name": "Payloads-erickorn",
-      "filename": "kstuff1.13-fpkg-dr-test8-rest-Payloads.elf",
-      "url": "https://github.com/erickorn/Payloads-erickorn/releases/download/Payloads/kstuff1.13-fpkg-dr-test8-rest.elf",
-      "description": "Payloads personales",
-      "version": "Payloads",
-      "category": "Utilities"
-    },
-    {
       "name": "PS5-TabShifter",
       "filename": "TabShifter-1.4.0.elf",
       "url": "https://github.com/xvvulcanvx/PS5-TabShifter/releases/download/v1.4.0/TabShifter.elf",
@@ -47,14 +39,6 @@
       "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
       "description": "VI patches for PS5",
       "version": "v1.9.5",
-      "category": "Utilities"
-    },
-    {
-      "name": "nexHEN",
-      "filename": "nexHEN-PS4-1.00.elf",
-      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS4.elf",
-      "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
-      "version": "v1.00",
       "category": "Utilities"
     }
   ]
