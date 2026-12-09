@@ -1,40 +1,11 @@
 [
   {
-    "name": "Direct Package Installer (PKG Sender)",
-    "repo": "Loopayeh/pkg-sender",
-    "asset_pattern": "^pkg-receiver.*\\.elf$",
-    "category": "Utilities",
-    "description": "Utilidad para la instalación remota de archivos PKG desde PC."
-  },
-  {
     "name": "ShadowMountPlus (Pre-Release)",
     "repo": "drakmor/ShadowMountPlus",
     "asset_pattern": "^shadowmountplus.*\\.elf$",
     "include_prereleases": true,
     "category": "System and Mounts",
     "description": "Herramienta para gestión de montajes del sistema de archivos."
-  },
-  {
-    "name": "KFStuff-Lite (Drakmor)",
-    "repo": "drakmor/kstuff-lite",
-    "asset_pattern": "^(kfstuff|kstuff).*\\.elf$",
-    "include_prereleases": true,
-    "category": "Kernel Tools",
-    "description": "Versión ligera de las utilidades de kernel de Drakmor."
-  },
-  {
-    "name": "Pegasus DL",
-    "repo": "pegasus-ps5/pegasus-dl",
-    "asset_pattern": "^pegasus_dl.*\\.elf$",
-    "category": "Tiendas",
-    "description": "Tienda de aplicaciones para PS5."
-  },
-  {
-    "name": "Apr-emu-updater",
-    "repo": "tsuramatsu1/apr-emu-updater",
-    "asset_pattern": "^apr_emu_updater.*\\.elf$",
-    "category": "Utilities",
-    "description": "Actualizador de emuladores para PS5."
   },
   {
     "name": "LegacyJB",
@@ -44,39 +15,11 @@
     "description": "Herramientas de ejecución LegacyJB."
   },
   {
-    "name": "YetAnotherControllerEnabler",
-    "repo": "MegaCadeDev/YetAnotherControllerEnabler",
-    "asset_pattern": ".*\\.elf$",
-    "category": "Utilities",
-    "description": "YetAnotherControllerEnabler is a homebrew payload for a PS5. It lets a controller from another console play on the PS5 by publishing a virtual DualSense and filling that pad with the other controller's buttons and sticks. The console treats the virtual pad like a DualSense: it can be assigned to a player, and games read it as a normal controller."
-  },
-  {
-    "name": "Payloads-erickorn",
-    "repo": "erickorn/Payloads-erickorn",
-    "asset_pattern": ".*\\.elf$",
-    "category": "Utilities",
-    "description": "Payloads personales"
-  },
-  {
-    "name": "ps5-linux-loader",
-    "repo": "soniciso1/ps5-linux-loader",
-    "asset_pattern": ".*\\.elf$",
-    "category": "System and Mounts",
-    "description": "Run Linux on PS5 - with 13.60 support including PS5 Pro (fork of ps5-linux/ps5-linux-loader)"
-  },
-  {
     "name": "PS5-TabShifter",
     "repo": "xvvulcanvx/PS5-TabShifter",
     "asset_pattern": ".*\\.elf$",
     "category": "Utilities",
     "description": "Standalone PS5 on-console payload to move apps between Games/Media tabs and hide offline PSN bloatware (Universal FW 5.00 – 13.60)"
-  },
-  {
-    "name": "NeoEnabler",
-    "repo": "gasb07/NeoEnabler",
-    "asset_pattern": ".*\\.elf$",
-    "category": "System and Mounts",
-    "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions"
   },
   {
     "name": "ps5-fpsunlocker-gta6",
