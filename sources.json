@@ -36,13 +36,6 @@
     "description": "VI patches for PS5"
   },
   {
-    "name": "kstuff-ng",
-    "repo": "EchoStretch/kstuff-ng ",
-    "asset_pattern": ".*\\.elf$",
-    "category": "Utilities",
-    "description": "Payload para PS5"
-  },
-  {
     "name": "nexHEN",
     "repo": "ItsJokerZz/nexHEN",
     "asset_pattern": ".*\\PS5.elf$",
