@@ -2,6 +2,14 @@
   "name": "Mi Repositorio PS5 Custom",
   "payloads": [
     {
+      "name": "ShadowMountPlus (Pre-Release)",
+      "filename": "shadowmountplus-1.17beta13b.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
+      "description": "Herramienta para gestión de montajes del sistema de archivos.",
+      "version": "1.17beta13b",
+      "category": "System and Mounts"
+    },
+    {
       "name": "LegacyJB",
       "filename": "LegacyJB-1.2.1.elf",
       "url": "https://github.com/Phoenixx1202/LegacyJB/releases/download/1.2.1/LegacyJB.elf",
