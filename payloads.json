@@ -1,4 +1,53 @@
 {
   "name": "Mi Repositorio PS5 Custom",
-  "payloads": []
+  "payloads": [
+    {
+      "name": "ShadowMountPlus (Pre-Release)",
+      "filename": "shadowmountplus-1.17beta13b.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
+      "description": "Herramienta para gestión de montajes del sistema de archivos.",
+      "version": "1.17beta13b",
+      "category": "System and Mounts"
+    },
+    {
+      "name": "LegacyJB",
+      "filename": "LegacyJB-1.2.1.elf",
+      "url": "https://github.com/Phoenixx1202/LegacyJB/releases/download/1.2.1/LegacyJB.elf",
+      "description": "Herramientas de ejecución LegacyJB.",
+      "version": "1.2.1",
+      "category": "Jailbreak"
+    },
+    {
+      "name": "PS5-TabShifter",
+      "filename": "TabShifter-1.4.0.elf",
+      "url": "https://github.com/xvvulcanvx/PS5-TabShifter/releases/download/v1.4.0/TabShifter.elf",
+      "description": "Standalone PS5 on-console payload to move apps between Games/Media tabs and hide offline PSN bloatware (Universal FW 5.00 – 13.60)",
+      "version": "v1.4.0",
+      "category": "Utilities"
+    },
+    {
+      "name": "ps5-fpsunlocker-gta6",
+      "filename": "ViceTuner_v2.4.2.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
+      "description": "Unlock FPS on Grand Theft Auto VI for jailbroken PS5",
+      "version": "v2.4.2",
+      "category": "Development"
+    },
+    {
+      "name": "VI-Patch",
+      "filename": "vi-patch-1.9.5.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
+      "description": "VI patches for PS5",
+      "version": "v1.9.5",
+      "category": "Utilities"
+    },
+    {
+      "name": "LPZ-Framegen",
+      "filename": "lpz_framegen-2.0.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf",
+      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
+      "version": "v2.0",
+      "category": "Utilities"
+    }
+  ]
 }
