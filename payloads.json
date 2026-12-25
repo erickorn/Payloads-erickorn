@@ -11,10 +11,10 @@
     },
     {
       "name": "LegacyJB",
-      "filename": "LegacyJB-1.2.1.elf",
-      "url": "https://github.com/Phoenixx1202/LegacyJB/releases/download/1.2.1/LegacyJB.elf",
+      "filename": "LegacyJB_1.2.3.elf",
+      "url": "https://github.com/Phoenixx1202/LegacyJB/releases/download/1.2.3/LegacyJB_1.2.3.elf",
       "description": "Herramientas de ejecución LegacyJB.",
-      "version": "1.2.1",
+      "version": "1.2.3",
       "category": "Jailbreak"
     },
     {
@@ -27,10 +27,10 @@
     },
     {
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "ViceTuner_v2.4.2.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
+      "filename": "ViceTuner_v2.4.3.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3/ViceTuner_v2.4.3.elf",
       "description": "Unlock FPS on Grand Theft Auto VI for jailbroken PS5",
-      "version": "v2.4.2",
+      "version": "v2.4.3",
       "category": "Development"
     },
     {
